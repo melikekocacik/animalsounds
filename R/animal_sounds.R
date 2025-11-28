@@ -35,3 +35,4 @@ check_arg <- function(arg, n = 1) {
                    class = "error_wrong_length_or_not_string")
   }
 }
+
